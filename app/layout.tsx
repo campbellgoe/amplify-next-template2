@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image"
 import { Inter } from "next/font/google";
 import "./app.css";
 
@@ -16,7 +17,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+        {children}
+        <footer>Hosted on <Image src="/amplify.svg" alt="Amplify" width={100} height={50} /> using <Image src="/next.svg" alt="Next.js" width={100} height={50}/> framework.</footer>
+      </body>
+      
     </html>
   );
 }
